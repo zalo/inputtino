@@ -3,6 +3,14 @@
 #include <inputtino/protected_types.hpp>
 #include <string.h>
 
+// Define high-resolution scroll constants if not present in older kernel headers
+#ifndef REL_WHEEL_HI_RES
+#define REL_WHEEL_HI_RES 0x0b
+#endif
+#ifndef REL_HWHEEL_HI_RES
+#define REL_HWHEEL_HI_RES 0x0c
+#endif
+
 namespace inputtino {
 
 std::vector<std::string> Mouse::get_nodes() const {

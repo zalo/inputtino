@@ -4,6 +4,11 @@
 #include <cstring>
 #include <inputtino/protected_types.hpp>
 
+// Define stylus button constant if not present in older kernel headers
+#ifndef BTN_STYLUS3
+#define BTN_STYLUS3 0x149
+#endif
+
 namespace inputtino {
 
 static const std::map<int, int> tool_to_linux = {

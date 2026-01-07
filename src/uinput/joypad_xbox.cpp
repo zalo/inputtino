@@ -7,6 +7,20 @@
 #include <optional>
 #include <thread>
 
+// Define gamepad button constants if not present in older kernel headers
+#ifndef BTN_SOUTH
+#define BTN_SOUTH 0x130
+#endif
+#ifndef BTN_EAST
+#define BTN_EAST 0x131
+#endif
+#ifndef BTN_NORTH
+#define BTN_NORTH 0x133
+#endif
+#ifndef BTN_WEST
+#define BTN_WEST 0x134
+#endif
+
 namespace inputtino {
 
 std::vector<std::string> XboxOneJoypad::get_nodes() const {
